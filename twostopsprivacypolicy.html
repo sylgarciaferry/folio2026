@@ -78,9 +78,9 @@
 </header>
 
 <main>
-  <span class="mono updated">Two Stops · Last updated 24 November 2026</span>
+  <span class="mono updated">Two Stops · Last updated 30 November 2026</span>
   <h1>Privacy Policy</h1>
-  <p class="lede">Two Stops does not collect, store or share any personal information. Your routes stay on your devices, and your location is never stored. This page explains what that means in practice.</p>
+  <p class="lede">Two Stops does not collect, store or share any personal information. Your routes stay on your devices, and your location is never stored with anything that identifies you. This page explains what that means in practice.</p>
 
   <section>
     <h2>Who I am</h2>
@@ -92,7 +92,7 @@
     <p>Two Stops asks for permission to use your device's location while you are using the app, its widgets or its Apple Watch app. Location is optional, and it is used for three things:</p>
     <ul>
       <li><strong>Opening on your nearest route and facing the right way.</strong> This is worked out on your device only. Your location is not sent anywhere for this.</li>
-      <li><strong>"Stops near me" and "Choose on a map".</strong> To list the stops around you, the app sends a location, rounded to roughly 100 metres, to my service (described below). It is used to answer that one request and is not stored or linked to you.</li>
+      <li><strong>"Stops near me" and "Choose on a map".</strong> To list the stops around you, the app sends your location, or the middle of the map, to my service (described below), which rounds it to roughly 100 metres. The list of stops found there may be kept for up to a day so it loads faster, with nothing that identifies you.</li>
       <li><strong>Widgets and Apple Watch.</strong> They use your location on the device to show your route in the direction you're heading.</li>
     </ul>
     <p>The app does not track your location in the background and does not build a history of where you have been. You can turn location access off at any time in <strong>Settings › Privacy &amp; Security › Location Services › Two Stops</strong>. Without it you can still search for stops by name.</p>
@@ -102,7 +102,7 @@
     <h2>Live departure data</h2>
     <p>To show real-time departures, delays and cancellations, Two Stops asks a small service that I run on Cloudflare. That service gets the information from the <a href="https://opendata.transport.nsw.gov.au/" rel="noopener">Transport for NSW Open Data</a> API and passes it back to the app.</p>
     <ul>
-      <li>Requests contain stop identifiers, or the rounded location described above for "Stops near me". They contain no name, account or device identifier.</li>
+      <li>Requests contain stop identifiers, or the location described above for "Stops near me". They contain no name, account or device identifier.</li>
       <li>As with any internet request, the service and Cloudflare can technically see your IP address and basic technical details such as the time of the request. The service uses your IP address only to limit how often one device can ask, and does not keep it or link it to you. Cloudflare may keep standard operational logs under its own <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">privacy policy</a>.</li>
       <li>Transport for NSW receives requests from my service, not from your device, so it does not see your IP address.</li>
     </ul>
