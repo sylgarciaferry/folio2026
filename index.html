@@ -105,7 +105,8 @@
         { "@type": "ListItem", "position": 4, "name": "Dough Calc, iOS baking app", "url": "https://sylgarcia.com/dough-calculator-app" },
         { "@type": "ListItem", "position": 5, "name": "Mirus Works, aged care rostering software", "url": "https://sylgarcia.com/mirusworks" },
         { "@type": "ListItem", "position": 6, "name": "Next Ferry, zero interaction iOS timetable", "url": "https://sylgarcia.com/nextferry" },
-        { "@type": "ListItem", "position": 7, "name": "Bee Breeders, Harbour Life affordable housing concept", "url": "https://sylgarcia.com/beebreeder" }
+        { "@type": "ListItem", "position": 7, "name": "Two Stops, iOS commute countdown", "url": "https://sylgarcia.com/twostops" },
+        { "@type": "ListItem", "position": 8, "name": "Bee Breeders, Harbour Life affordable housing concept", "url": "https://sylgarcia.com/beebreeder" }
       ]
     }
   ]
@@ -846,6 +847,49 @@
       </div>
       <nav class="case-nav" aria-label="More projects">
         <a href="/mirusworks" data-nav="prev"><span class="dir">← Previous</span><span class="name">Mirus Works</span></a>
+        <a href="/twostops" class="next" data-nav="next"><span class="dir">Next →</span><span class="name">Two Stops</span></a>
+      </nav>
+    </article>
+
+    <!-- ============ TWO STOPS ============ -->
+    <article class="case" id="c-twostops" hidden>
+      <span class="mono case-eyebrow">Two Stops · iOS · Personal</span>
+      <h1 class="case-title">Two Stops</h1>
+      <h2 class="case-hook">How I got back to the idea that started Next Ferry</h2>
+      <figure class="case-hero">
+        <img src="images/twostops-hero.jpg" alt="Two Stops iOS app showing live countdowns for bus, ferry, metro and train routes" loading="lazy" decoding="async">
+      </figure>
+      <section class="case-section">
+        <h3>Challenge</h3>
+        <p>Most days you already know where you're going. You just need to know when to leave. Yet transport apps make you search, plan and scroll a map before they tell you.</p>
+        <p>That was the original idea: your two stops, one countdown, and your time back. Next Ferry was the first slice of it, one route between Manly and Circular Quay. Two Stops is the whole thing, for any commute in Sydney.</p>
+      </section>
+      <section class="case-section">
+        <h3>Role</h3>
+        <p>I designed, built and shipped it, with AI doing the parts I couldn't. You pick two stops once. From then on the app opens on a running countdown, facing the right way from where you are, and late or cancelled services show at a glance.</p>
+        <p>The hard part was keeping it quiet while real commutes are messy. A bus stop has two sides of the road and a busy interchange has several stands, so you choose the exact one up front and never think about it again. The same countdown follows you to widgets and Apple Watch.</p>
+      </section>
+      <section class="case-section">
+        <h3>Outcome</h3>
+        <p>Two Stops is on the App Store for buses, trains, ferries, metro and light rail. The first route is free, extra routes are one-off purchases, and there are no ads, accounts or tracking. Open it, read one number, get on with your day.</p>
+        <a class="case-store" href="https://apps.apple.com/au/app/two-stops/id6838278057" target="_blank" rel="noopener">Download Two Stops on the App Store ↗</a>
+        <a class="case-store" href="https://twostops.app/" target="_blank" rel="noopener">Visit twostops.app ↗</a>
+      </section>
+      <div class="stats">
+        <div class="stat"><strong data-final="2">2</strong><span class="mono">Stops to pick, once</span></div>
+        <div class="stat"><strong data-final="5">5</strong><span class="mono">Ways to travel, one countdown</span></div>
+        <div class="stat"><strong data-final="Solo">Solo</strong><span class="mono">Design, build and ship</span></div>
+      </div>
+      <div class="case-imgs">
+        <figure><img src="images/twostops-1.jpg" alt="Two Stops screens for choosing the exact bus stand and the stop for the trip back" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/twostops-2.jpg" alt="Two Stops countdown on iPhone and Apple Watch" loading="lazy" decoding="async"></figure>
+      </div>
+      <div class="case-cta">
+        <span class="mono">Ask me what I left out to keep it this quiet</span>
+        <a class="case-talk" href="/contact" data-cta>Get in touch</a>
+      </div>
+      <nav class="case-nav" aria-label="More projects">
+        <a href="/nextferry" data-nav="prev"><span class="dir">← Previous</span><span class="name">Next Ferry</span></a>
         <a href="/beebreeder" class="next" data-nav="next"><span class="dir">Next →</span><span class="name">Bee Breeders</span></a>
       </nav>
     </article>
@@ -885,7 +929,7 @@
         <a class="case-talk" href="/contact" data-cta>Get in touch</a>
       </div>
       <nav class="case-nav" aria-label="More projects">
-        <a href="/nextferry" data-nav="prev"><span class="dir">← Previous</span><span class="name">Next Ferry</span></a>
+        <a href="/twostops" data-nav="prev"><span class="dir">← Previous</span><span class="name">Two Stops</span></a>
         <a href="/flagship" class="next" data-nav="next"><span class="dir">Next →</span><span class="name">Flagship AI</span></a>
       </nav>
     </article>
@@ -1014,6 +1058,14 @@ const ROUTES=[
   img:'images/ferry-hero.jpg?v=3',
   seoTitle:'Next Ferry — A Zero Interaction iOS Timetable App | Sylvain Garcia',
   seoDesc:'I designed and shipped Next Ferry, a zero-interaction iOS app that shows Sydney commuters their next ferry without a single tap.'},
+
+ {slug:'twostops',            id:'c-twostops',kind:'project',title:'Two Stops',
+  impact:'iOS commute countdown', meta:'Two Stops · iOS · Personal',
+  note:'How I got back to the idea that started Next Ferry',
+  aside:'Pick two stops once. After that, just look.',
+  img:'images/twostops-hero.jpg',
+  seoTitle:'Two Stops — A Commute Countdown App for Sydney | Sylvain Garcia',
+  seoDesc:'I designed, built and shipped Two Stops, an iOS app that counts down to your next bus, train, ferry or metro between two stops in Sydney.'},
 
  {slug:'beebreeder',          id:'c-bee',kind:'project',title:'Bee Breeders',
   impact:'Sydney affordable housing', meta:'Bee Breeders · Competition · 2018',
